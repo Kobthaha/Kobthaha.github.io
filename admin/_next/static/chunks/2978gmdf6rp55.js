@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,952214,e=>{"use strict";var t=e.i(630119);let a={name:"zodiac-aries",size:24,node:[["path",{d:"M12 7.5a4.5 4.5 0 1 1 5 4.5",key:"k987hv"}],["path",{d:"M7 12a4.5 4.5 0 1 1 5-4.5V21",key:"mjup0w"}]]};a.node;let o=(0,t.default)(a);e.s(["__iconData",0,a,"default",0,o])}]);

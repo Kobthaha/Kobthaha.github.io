@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,855491,e=>{"use strict";var t=e.i(630119);let c={name:"zodiac-taurus",size:24,node:[["circle",{cx:"12",cy:"15",r:"6",key:"lhqcmb"}],["path",{d:"M18 3A6 6 0 0 1 6 3",key:"1p399e"}]]};c.node;let a=(0,t.default)(c);e.s(["__iconData",0,c,"default",0,a])}]);

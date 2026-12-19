@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,515626,e=>{"use strict";var t=e.i(630119);let a={name:"thermometer",size:24,node:[["path",{d:"M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z",key:"17jzev"}]]};a.node;let o=(0,t.default)(a);e.s(["__iconData",0,a,"default",0,o])}]);

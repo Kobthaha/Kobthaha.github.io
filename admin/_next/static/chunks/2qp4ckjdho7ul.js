@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,37767,e=>{"use strict";var t=e.i(630119);let o={name:"usb-c-port",size:24,node:[["path",{d:"M6 12h12",key:"8npq4p"}],["rect",{x:"2",y:"8",width:"20",height:"8",rx:"4",key:"86l77p"}]]};o.node;let i=(0,t.default)(o);e.s(["__iconData",0,o,"default",0,i])}]);

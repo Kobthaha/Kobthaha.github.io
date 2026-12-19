@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,158087,e=>{"use strict";var t=e.i(630119);let l={name:"line-squiggle",size:24,node:[["path",{d:"M7 3.5c5-2 7 2.5 3 4C1.5 10 2 15 5 16c5 2 9-10 14-7s.5 13.5-4 12c-5-2.5.5-11 6-2",key:"1lrphd"}]]};l.node;let c=(0,t.default)(l);e.s(["__iconData",0,l,"default",0,c])}]);

@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,660227,e=>{"use strict";var t=e.i(630119);let o={name:"fish-symbol",size:24,node:[["path",{d:"M2 16s9-15 20-4C11 23 2 8 2 8",key:"h4oh4o"}]]};o.node;let s=(0,t.default)(o);e.s(["__iconData",0,o,"default",0,s])}]);

@@ -1,0 +1,24 @@
+{
+  "name": "ONICHAN.SITE",
+  "short_name": "ONICHAN",
+  "description": "ONICHAN.SITE — tool game, key tự động, Liên Quân và Free Fire.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07050a",
+  "theme_color": "#e3c391",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/113hax/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/113hax/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

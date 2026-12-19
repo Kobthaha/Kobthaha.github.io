@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,854613,e=>{"use strict";var t=e.i(630119);let a={name:"kanban",size:24,node:[["path",{d:"M5 3v14",key:"9nsxs2"}],["path",{d:"M12 3v8",key:"1h2ygw"}],["path",{d:"M19 3v18",key:"1sk56x"}]]};a.node;let d=(0,t.default)(a);e.s(["__iconData",0,a,"default",0,d])}]);

@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,91725,e=>{"use strict";var t=e.i(30119);let s={name:"minus",size:24,node:[["path",{d:"M5 12h14",key:"1ays0h"}]]};s.node;let i=(0,t.default)(s);e.s(["Minus",0,i],91725)}]);
